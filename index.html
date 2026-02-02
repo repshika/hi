@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Valentine Proposal</title>
+<style>
+body {
+text-align: center;
+margin-top: 120px;
+font-family: Arial, sans-serif;
+background-color: #ffe6eb;
+}
+
+button {
+padding: 12px 25px;
+font-size: 18px;
+margin: 10px;
+cursor: pointer;
+}
+
+#noBtn {
+position: absolute;
+}
+</style>
+
+<script>
+function sayYes() {
+alert("Yay ❤️ You are officially her Valentine!");
+}
+
+function sayNo() {
+alert("Error: You are already her Valentine ❤️");
+}
+
+function moveNo() {
+let x = Math.random() * (window.innerWidth - 100);
+let y = Math.random() * (window.innerHeight - 50);
+document.getElementById("noBtn").style.left = x + "px";
+document.getElementById("noBtn").style.top = y + "px";
+}
+</script>
+</head>
+
+<body>
+<h1>Will you be my Valentine?</h1>
+
+<button onclick="sayYes()">Yes</button>
+<button id="noBtn" onmouseover="moveNo()" onclick="sayNo()">No</button>
+</body>
+</html>
